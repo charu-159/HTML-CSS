@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css transform</title>
+    <style>
+        .box{
+            height: 70px;
+            width:70px ;
+            border: 2px solid black;
+            border-radius: 5px;
+            background-color: plum;
+            position: relative;
+            top: 10px;
+            left: 10px;
+
+            animation-name:ghumakkad ;
+            animation-duration: 2s;
+            animation-timing-function:ease-in-out ;
+            animation-delay: 1sec;
+            /*animation-iteration-count: 5;*/
+            animation-iteration-count:infinite;
+            /*animation-direction: reverse;*/
+            animation-direction: alternate-reverse;
+
+            
+            /*animation: ghumakkad 2s ease-in-out 1s infinite reverse;*/
+
+
+        }
+        @keyframes ghumakkad {
+            0%{left:10px;}
+            60%{left:60px;}
+            100%{left :200px;}
+            
+        }
+         </style>
+</head>
+<body>
+    <div class="box">animated</div>
+</body>

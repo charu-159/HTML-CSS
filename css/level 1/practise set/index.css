@@ -1,0 +1,52 @@
+/*for practise 1*/
+/*this is red color*/
+/*#heading{
+    color:red;
+}*/
+/*-----practise5*/
+*{
+    margin:0px;
+    padding:0px;
+}
+nav{
+    padding:5px;
+}
+nav a{
+    text-decoration: none;
+    margin-left: 50px;
+    padding: 5px;
+}
+header{
+   background-color: rgb(117, 103, 130);
+   height: 30px;
+}
+#second{
+    height: 50px;
+    width: 50px;
+    background-color: green;
+    border-radius: 50%;
+}
+.box{
+    height: 100px;
+    width:100px ;
+    background-color: blueviolet;
+    display: inline-block;
+}
+#box2{
+    z-index: 2;
+    position: absolute;
+    left: 20px;
+}
+#container{
+    border: 5px solid;
+    margin:5px;
+}
+#box4{
+    position: fixed;
+    right:10px;
+}
+footer{
+    position:fixed;
+    bottom:10px;
+    background-color: hotpink;
+}
